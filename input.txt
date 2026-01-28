@@ -1,0 +1,22 @@
+Erma;Norton;L3;Unacceptable
+Leticia;Krueger;L4;Outstanding
+Susie;Yu;L4;Needs improvement
+Alphonso;Roberson;L6;Unacceptable
+Shelby;Dickson;L1;Outstanding
+Cedrick;Sullivan;L2;Meets expectations
+Wyatt;Booth;L5;Unacceptable
+Karin;Moody;L7;Meets expectations
+Janell;Davis;L6;Unacceptable
+Milton;Petersen;L8;Meets expectations
+Ada;Lovelace;L8;Outstanding
+Caroline;Dickson;L2;Exceeds expectations
+Zeke;Dickson;L3;Meets expectations
+Nora;Dickson;L8;Outstanding
+Cece;Krueger;L2;Needs improvement
+Lake;Zen;L1;Needs improvement
+Thor;Yu;L5;Meets expectations
+Candace;Yu;L1;Exceeds expectations
+Ariel;Wang;L2;Needs improvement
+Opal;Yu;L7;Outstanding
+Charriot;Zen;L5;Meets expectations
+Addison;Oak;L4;Meets expectations
